@@ -13,8 +13,8 @@
         <div class="row">
             <div class="col-md-12">
                 <div>
-                    <h3 class="text-center my-4">Dasar Laravel 12</h3>
-                    <h5 class="text-center">SMK TELKOM MAKASSAR</a></h5>
+                    <h3 class="text-center my-4">Data Products</h3>
+                    <h5 class="text-center">DIKA LAGI BELAJAR DASAR LARAVEL</h5>
                     <hr>
                 </div>
                 <div class="card border-0 shadow-sm rounded">
@@ -25,6 +25,7 @@
                                 <tr>
                                     <th scope="col">IMAGE</th>
                                     <th scope="col">TITLE</th>
+                                    <th scope="col">DESCRIPTION</th>
                                     <th scope="col">PRICE</th>
                                     <th scope="col">STOCK</th>
                                     <th scope="col" style="width: 20%">ACTIONS</th>
@@ -37,6 +38,7 @@
                                             <img src="{{ asset('/storage/products/'.$product->image) }}" class="rounded" style="width: 150px">
                                         </td>
                                         <td>{{ $product->title }}</td>
+                                        <td>{{ $product->description }}</td>
                                         <td>{{ "Rp " . number_format($product->price,2,',','.') }}</td>
                                         <td>{{ $product->stock }}</td>
                                         <td class="text-center">
